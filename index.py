@@ -354,10 +354,114 @@ s = input('enter the email')
 # print(sys.modules .keys())
 
 # -------------------------garbage collection -------------------------
-import sys
-a=[1,2,3,4,5]
-print(sys.getrefcount(a))
-y =a
-print(sys.getrefcount(y))
-z=y
-print(sys.getrefcount(z))
+# import sys
+# a=[1,2,3,4,5]
+# print(sys.getrefcount(a))
+# y =a
+# print(sys.getrefcount(y))
+# z=y
+# print(sys.getrefcount(z))
+
+
+
+# --------------------------------------------------
+def is_even(num):
+  """
+  This function returns if a given number is odd or even
+  input - any valid integer
+  output - odd/even
+  created on - 16th Nov 2022
+  """
+  if type(num) == int:
+    if num % 2 == 0:
+      return 'even'
+    else:
+      return 'odd'
+  else:
+    return 'pagal hai kya?'
+
+# function
+# function_name(input)
+for i in range(1,11):
+  x = is_even(i)
+  print(x)
+
+
+# -----------------------------------------------------
+# *args
+# allows us to pass a variable number of non-keyword arguments to a function.
+
+def multiply(*kwargs):
+  product = 1
+
+  for i in kwargs:
+    product = product * i
+
+  print(kwargs)
+  return product
+
+# ------------------------------------------------------
+# **kwargs
+# **kwargs allows us to pass any number of keyword arguments.
+# Keyword arguments mean that they contain a key-value pair, like a Python dictionary.
+
+def display(**salman):
+
+  for (key,value) in salman.items():
+    print(key,'->',value)
+
+# --------------------------------------------------------
+# check if a string has 'a'
+a = lambda s:'a' in s
+a('hello')
+
+
+# ===================================================
+# Example
+
+# def square(x):
+#   return x**2
+
+# def cube(x):
+#   return x**3
+
+# HOF
+def transform(f,L):
+  output = []
+  for i in L:
+    output.append(f(i))
+
+  print(output)
+
+L = [1,2,3,4,5]
+
+transform(lambda x:x**3,L)
+# ---------------------------------------------
+
+
+# odd/even labelling of list items
+L = [1,2,3,4,5]
+list(map(lambda x:'even' if x%2 == 0 else 'odd',L))
+
+# ----------------------------------------------
+# fetch names from a list of dict
+
+users = [
+    {
+        'name':'Rahul',
+        'age':45,
+        'gender':'male'
+    },
+    {
+        'name':'Nitish',
+        'age':33,
+        'gender':'male'
+    },
+    {
+        'name':'Ankita',
+        'age':50,
+        'gender':'female'
+    }
+]
+
+list(map(lambda users:users['gender'],users))
