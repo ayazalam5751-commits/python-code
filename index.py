@@ -465,3 +465,26 @@ users = [
 ]
 
 list(map(lambda users:users['gender'],users))
+
+# list(map(lambda users:users['gender'],users))
+
+# ------------------------------------------------
+# number = {20,30,55}
+# h = set([1,2,3,4])
+# print(number)
+# print(h)
+# s = {}
+# print(type(s))
+# number.add(50)
+# number.add(99)
+# print(number)
+set1 = {12,23,45,11}
+set2 ={33,11,2222}
+# print(set1|set2)
+# print(set1.remove(12))
+# print(set1)
+# set1.discard(9999)
+# print(set1)
+# set1.pop()
+# print(set1)
+print(set1&set2)
