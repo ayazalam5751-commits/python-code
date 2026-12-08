@@ -487,4 +487,125 @@ set2 ={33,11,2222}
 # print(set1)
 # set1.pop()
 # print(set1)
-print(set1&set2)
+# print(set1&set2)
+
+
+# class Fraction:
+
+#   # parameterized constructor
+#   def __init__(self,x,y):
+#     self.num = x
+#     self.den = y
+
+#   def __str__(self):
+#     return '{}/{}'.format(self.num,self.den)
+
+#   def __add__(self,other):
+#     new_num = self.num*other.den + other.num*self.den
+#     new_den = self.den*other.den
+
+#     return '{}/{}'.format(new_num,new_den)
+
+#   def __sub__(self,other):
+#     new_num = self.num*other.den - other.num*self.den
+#     new_den = self.den*other.den
+
+#     return '{}/{}'.format(new_num,new_den)
+
+#   def __mul__(self,other):
+#     new_num = self.num*other.num
+#     new_den = self.den*other.den
+
+#     return '{}/{}'.format(new_num,new_den)
+
+#   def __truediv__(self,other):
+#     new_num = self.num*other.den
+#     new_den = self.den*other.num.  
+
+#     return '{}/{}'.format(new_num,new_den)
+
+#   def convert_to_decimal(self):
+#     return self.num/self.den
+
+
+# class Atm:
+
+#     # Constructor
+#     def __init__(self):
+#         print(id(self))
+#         self.pin = ''
+#         self.balance = 0
+
+#     def menu(self):
+#         user_input = input("""
+#         Hi, how can I help you?
+#         1. Press 1 to create pin
+#         2. Press 2 to change pin
+#         3. Press 3 to check balance
+#         4. Press 4 to withdraw
+#         5. Anything else to exit
+#         """)
+
+#         if user_input == '1':
+#             self.create_pin()
+#         elif user_input == '2':
+#             self.change_pin()
+#         elif user_input == '3':
+#             self.check_balance()
+#         elif user_input == '4':
+#             self.withdraw()
+#         else:
+#             print("Thank you for using ATM!")
+
+#     def create_pin(self):
+#         user_pin = input('Enter your pin: ')
+#         self.pin = user_pin
+
+#         user_balance = int(input('Enter balance: '))
+#         self.balance = user_balance
+
+#         print('Pin created successfully')
+#         self.menu()
+
+#     def change_pin(self):
+#         old_pin = input('Enter old pin: ')
+
+#         if old_pin == self.pin:
+#             new_pin = input('Enter new pin: ')
+#             self.pin = new_pin
+#             print('Pin change successful')
+#         else:
+#             print('Incorrect old pin')
+
+#         self.menu()
+
+#     def check_balance(self):
+#         user_pin = input('Enter your pin: ')
+
+#         if user_pin == self.pin:
+#             print('Your balance is:', self.balance)
+#         else:
+#             print('Incorrect pin')
+
+#         self.menu()
+
+#     def withdraw(self):
+#         user_pin = input('Enter your pin: ')
+
+#         if user_pin == self.pin:
+#             amount = int(input('Enter the amount: '))
+
+#             if amount > 0 and amount <= self.balance:
+#                 self.balance = self.balance - amount
+#                 print('Withdrawal successful. Balance is:', self.balance)
+#             else:
+#                 print('Insufficient balance or invalid amount')
+#         else:
+#             print('Incorrect pin')
+
+#         self.menu()
+
+
+# Creating object
+# sbi = Atm()
+# sbi.menu()
